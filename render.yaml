@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: welding-website
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_USER
+        value: admin
+      - key: ADMIN_PASS
+        value: welding2026
+      - key: ADMIN_EMAIL
+        value: barua.yako@gmail.com

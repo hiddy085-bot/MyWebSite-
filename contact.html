@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welding Solutions | Mawasiliano</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🔨 Welding Solutions</h1>
+            <p>Mageti na Madirisha ya Ubora wa Juu</p>
+        </div>
+        <nav>
+            <a href="index.html">Nyumbani</a>
+            <a href="contact.html" class="active">Mawasiliano</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="mawasiliano">
+            <h2>Wasiliana Nasi</h2>
+            <p>Jaza fomu hapa chini ili tuwasiliane nawe kuhusu bidhaa zako unazozihitaji.</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Taarifa Zetu</h3>
+                    <p><strong>📍 Anwani:</strong> Dar es Salaam, Tanzania</p>
+                    <p><strong>📞 Simu:</strong> 0617945051</p>
+                    <p><strong>✉️ Barua pepe:</strong> hiddy085@gmail.com</p>
+                    <p><strong>🕒 Saa za kazi:</strong> Jumatatu - Ijumaa: 8:00 - 17:00</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3>Tuma Ujumbe</h3>
+                    
+                    <div class="form-group">
+                        <label for="jina">Jina lako *</label>
+                        <input type="text" id="jina" name="jina" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="simu">Namba ya Simu *</label>
+                        <input type="tel" id="simu" name="simu" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="barua">Barua pepe</label>
+                        <input type="email" id="barua" name="barua">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bidhaa">Unavutiwa na bidhaa gani?</label>
+                        <select id="bidhaa" name="bidhaa">
+                            <option value="">--Chagua bidhaa--</option>
+                            <option value="geti-rahisi">Geti Rahisi</option>
+                            <option value="geti-kisasa">Geti Kisasa</option>
+                            <option value="dirisha-rahisi">Dirisha Rahisi</option>
+                            <option value="dirisha-kisasa">Dirisha Kisasa</option>
+                            <option value="nyengine">Nyingine (Taja hapa chini)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="ujumbe">Ujumbe wako *</label>
+                        <textarea id="ujumbe" name="ujumbe" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Tuma Ujumbe</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Welding Solutions. Haki zote zimehifadhiwa.</p>
+        <p>Simu: 0712 345 678 | Barua: info@weldingsolutions.com</p>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>
